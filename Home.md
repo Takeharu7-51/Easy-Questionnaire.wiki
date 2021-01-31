@@ -1,4 +1,4 @@
-# Easyアンケート(questionnaireApp)について
+# Easyアンケート(Easy-Questionnaire)について
 
 ## 実際のリンクはこちら↓
 [https://ancient-reaches-07414.herokuapp.com/](https://ancient-reaches-07414.herokuapp.com/)
